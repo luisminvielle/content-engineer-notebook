@@ -11,7 +11,93 @@ export default function Post() {
       <h2 style={{ borderBottom: 'none', marginBottom: '18px' }}>
         How I Run Claude Code as a Content Pipeline
       </h2>
-      <div className="story-image">[ figure: the rig, sketched ]</div>
+      <figure className="lede-figure">
+        <svg
+          viewBox="0 0 760 260"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="Sketch of the rig: inputs feed Claude Code, which writes drafts, which go through an Ahrefs gap check and a GEO slash AEO pass before shipping"
+        >
+          <defs>
+            <marker
+              id="arrow2"
+              viewBox="0 0 10 10"
+              refX="9"
+              refY="5"
+              markerWidth="7"
+              markerHeight="7"
+              orient="auto-start-reverse"
+            >
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#111" />
+            </marker>
+          </defs>
+          <g
+            fill="none"
+            stroke="#111"
+            strokeWidth="1.25"
+            fontFamily="'Source Serif Pro', Georgia, serif"
+            fontSize="13"
+          >
+            <rect x="20" y="30" width="140" height="44" />
+            <text x="90" y="57" textAnchor="middle" fill="#111">
+              Keyword list
+            </text>
+            <rect x="20" y="90" width="140" height="44" />
+            <text x="90" y="117" textAnchor="middle" fill="#111">
+              Style guide
+            </text>
+            <rect x="20" y="150" width="140" height="44" />
+            <text x="90" y="177" textAnchor="middle" fill="#111">
+              Past drafts
+            </text>
+
+            <rect x="250" y="90" width="180" height="60" />
+            <text x="340" y="118" textAnchor="middle" fill="#111">
+              Claude Code
+            </text>
+            <text x="340" y="136" textAnchor="middle" fill="#5a5a5a" fontSize="11">
+              draft + self-review loop
+            </text>
+
+            <rect x="490" y="30" width="180" height="44" />
+            <text x="580" y="57" textAnchor="middle" fill="#111">
+              Ahrefs gap check
+            </text>
+
+            <rect x="490" y="90" width="180" height="60" />
+            <text x="580" y="118" textAnchor="middle" fill="#111">
+              GEO / AEO pass
+            </text>
+            <text x="580" y="136" textAnchor="middle" fill="#5a5a5a" fontSize="11">
+              LLM-surface rewrite
+            </text>
+
+            <rect x="490" y="165" width="180" height="44" />
+            <text x="580" y="192" textAnchor="middle" fill="#111">
+              CMS publish
+            </text>
+
+            <line x1="160" y1="52" x2="250" y2="112" markerEnd="url(#arrow2)" />
+            <line x1="160" y1="112" x2="250" y2="120" markerEnd="url(#arrow2)" />
+            <line x1="160" y1="172" x2="250" y2="128" markerEnd="url(#arrow2)" />
+
+            <line x1="430" y1="108" x2="490" y2="52" markerEnd="url(#arrow2)" />
+            <line x1="430" y1="120" x2="490" y2="120" markerEnd="url(#arrow2)" />
+            <line x1="430" y1="132" x2="490" y2="187" markerEnd="url(#arrow2)" />
+          </g>
+          <text
+            x="380"
+            y="240"
+            textAnchor="middle"
+            fill="#5a5a5a"
+            fontFamily="'Source Serif Pro', Georgia, serif"
+            fontSize="12"
+            fontStyle="italic"
+          >
+            Fig. 2 — The rig, sketched.
+          </text>
+        </svg>
+      </figure>
 
       <div className="post-body">
         <p>
